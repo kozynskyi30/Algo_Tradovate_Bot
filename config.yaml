@@ -1,0 +1,18 @@
+bot:
+  environment: demo
+  log_level: INFO
+  log_file: logs/bot.log
+
+risk:
+  max_position_size: 1
+  max_daily_loss: 500.0
+  max_open_orders: 3
+
+strategy:
+  name: SMAcrossover
+  symbol: NQ
+  params:
+    fast_period: 9
+    slow_period: 21
+    order_qty: 1
+    order_type: Market
